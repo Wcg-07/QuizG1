@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Wilson castro garcia">
+    <title>QuizG1</title>
+</head>
+<body>
+
+    <h1>QuizG1</h1>
+    <p id="status">Cargando datos..</p>
+
+    <div id="tableWrap" style="display:none">
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>imagen</th>
+                    <th>Titulo</th>
+                    <th>Sinopsis</th>
+                    <th>Año</th>
+                    <th>Episodios</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+
+    <script src="js/index.js">fetcAnime()</script>
+</body>
+</html>
